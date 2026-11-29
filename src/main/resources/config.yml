@@ -1,0 +1,14 @@
+# 모든 경험치 획득량 배수 (다이아 채굴 등 경험치 구슬을 먹을 때)
+xp-multiplier: 5
+
+# 브리즈 막대기 드롭 수량 배수 (기본 드롭 수량 x 배수)
+breeze-rod-multiplier: 3
+
+# 게임 시작 후 마크 시간으로 며칠이 지나면 철퇴 소유자가 승리할지
+win-after-days: 7
+
+# 죽고 부활한 뒤 움직일 수 없는 시간(초)
+freeze-seconds: 60
+
+# 구리 던전(시련의 방) 탐색 반경 (청크 단위)
+compass-search-radius-chunks: 64

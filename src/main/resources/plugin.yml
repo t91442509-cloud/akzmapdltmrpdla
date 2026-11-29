@@ -1,0 +1,14 @@
+name: MaceGame
+version: 1.0.0
+main: dev.macegame.MaceGamePlugin
+api-version: '1.21.11'
+description: 철퇴 쟁탈 게임 플러그인
+commands:
+  game:
+    description: 철퇴 쟁탈 게임을 시작하거나 멈춥니다.
+    usage: /game <start|stop>
+    permission: macegame.admin
+permissions:
+  macegame.admin:
+    description: 게임 시작/종료 권한
+    default: op
